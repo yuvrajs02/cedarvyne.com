@@ -1,0 +1,221 @@
+/* =========================================================================
+   Cedar Vyne — Articles.css
+   Styles that only the Articles page (articles.html) needs.
+   Loaded after Style.css.
+   ========================================================================= */
+
+/* --- Hero accent ------------------------------------------------------- */
+.articles-hero {
+  background:
+    radial-gradient(70% 60% at 20% 10%, rgba(139, 163, 148, 0.24), transparent 60%),
+    radial-gradient(85% 70% at 90% 90%, rgba(195, 161, 115, 0.24), transparent 58%),
+    linear-gradient(170deg, #0c1f18 0%, #14281f 55%, #0a1a13 100%);
+}
+
+.articles-hero-inner {
+  max-width: 60ch;
+}
+
+/* --- Intro row --------------------------------------------------------- */
+.articles-content {
+  background: var(--cream);
+}
+
+.articles-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: clamp(24px, 4vw, 64px);
+  align-items: end;
+  padding-bottom: clamp(28px, 4vw, 44px);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: clamp(26px, 3.5vw, 40px);
+}
+
+.articles-intro h2 {
+  font-size: clamp(1.7rem, 2.9vw, 2.4rem);
+  margin-top: 8px;
+}
+
+.articles-intro p {
+  font-size: 0.94rem;
+  line-height: 1.8;
+  color: var(--moss);
+  max-width: 46ch;
+}
+
+/* --- Filters ----------------------------------------------------------- */
+.article-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: clamp(24px, 3vw, 36px);
+}
+
+.article-filter {
+  padding: 9px 18px;
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--moss);
+  transition: background 0.3s var(--ease), color 0.3s var(--ease),
+    border-color 0.3s var(--ease);
+}
+
+.article-filter:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.article-filter.is-active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--cream);
+}
+
+/* --- Short article list ------------------------------------------------ */
+.short-article-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 26px);
+}
+
+.short-article {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(16px, 2.4vw, 26px);
+  padding: clamp(22px, 3vw, 32px);
+  background: var(--paper);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+  transition: border-color 0.35s var(--ease), transform 0.35s var(--ease),
+    box-shadow 0.35s var(--ease);
+}
+
+.short-article:hover {
+  border-color: rgba(195, 161, 115, 0.6);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-sm);
+}
+
+.short-article-index {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  line-height: 1;
+  color: var(--brass-deep);
+  opacity: 0.8;
+}
+
+.short-article-meta {
+  display: block;
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--moss);
+  margin-bottom: 10px;
+}
+
+.short-article-meta i {
+  font-style: normal;
+  color: var(--brass-deep);
+  margin-inline: 4px;
+}
+
+.short-article h3 {
+  font-size: clamp(1.1rem, 1.5vw, 1.28rem);
+  line-height: 1.25;
+  margin-bottom: 8px;
+}
+
+.short-article p {
+  font-size: 0.86rem;
+  line-height: 1.75;
+  color: var(--moss);
+}
+
+.short-article-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 3px;
+  transition: color 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+
+.short-article-link:hover {
+  color: var(--brass-deep);
+  border-color: var(--brass-deep);
+}
+
+.short-article[hidden] {
+  display: none;
+}
+
+/* --- Note band --------------------------------------------------------- */
+.articles-note {
+  background: var(--paper);
+  border-top: 1px solid var(--line-soft);
+  padding-block: clamp(46px, 6vw, 76px);
+}
+
+.articles-note-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.articles-note-inner .section-label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.articles-note-inner h2 {
+  font-size: clamp(1.4rem, 2.3vw, 1.9rem);
+  font-weight: 400;
+}
+
+.articles-note-inner h2 a {
+  color: var(--brass-deep);
+  border-bottom: 1px solid rgba(195, 161, 115, 0.5);
+  transition: color 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+
+.articles-note-inner h2 a:hover {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+/* --- Responsive -------------------------------------------------------- */
+@media (max-width: 960px) {
+  .articles-intro {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+@media (max-width: 760px) {
+  .short-article-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .short-article {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .short-article-index {
+    font-size: 1.1rem;
+  }
+}

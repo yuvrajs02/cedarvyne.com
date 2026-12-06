@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Short, practical Cedar Vyne articles on branding, web design, SEO and business growth.">
+  <title>Articles | Cedar Vyne</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+  <link rel="stylesheet" href="Articles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="articles-page">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Cedar Vyne home">
+        <svg class="logo-mark" viewBox="0 0 72 68" aria-hidden="true">
+          <text class="cv-c" x="-1" y="52" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="62" font-weight="500">C</text>
+          <text class="cv-v" x="25" y="58" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="56" font-weight="500">V</text>
+        </svg>
+        <span class="logo-word">Cedar <em>Vyne</em></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li class="nav-item has-menu">
+            <button class="nav-link" type="button" aria-haspopup="true">Work <span>▾</span></button>
+            <div class="dropdown-menu">
+              <a href="index.html#work">Case studies</a>
+              <a href="index.html#work">Featured projects</a>
+              <a href="index.html#work">Results</a>
+            </div>
+          </li>
+          <li class="nav-item has-menu">
+            <button class="nav-link" type="button" aria-haspopup="true">Services <span>▾</span></button>
+            <div class="dropdown-menu">
+              <a href="index.html#services">SEO</a>
+              <a href="index.html#services">Web design &amp; development</a>
+              <a href="index.html#services">Social media management</a>
+              <a href="index.html#services">Creative design</a>
+            </div>
+          </li>
+          <li class="nav-item has-menu">
+            <button class="nav-link" type="button" aria-haspopup="true">About <span>▾</span></button>
+            <div class="dropdown-menu">
+              <a href="index.html#about">Story</a>
+              <a href="index.html#about">Mission</a>
+              <a href="index.html#process">Process</a>
+            </div>
+          </li>
+          <li class="nav-item has-menu">
+            <button class="nav-link" type="button" aria-haspopup="true" aria-current="page">Insights <span>▾</span></button>
+            <div class="dropdown-menu">
+              <a href="blog.html">Blog</a>
+              <a href="articles.html">Articles</a>
+              <a href="guides.html">Guides</a>
+              <a href="resources.html">Resources</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+
+      <a href="index.html#contact" class="btn btn-primary header-cta">Book a call</a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-controls="nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- =============================== Hero ============================== -->
+    <section class="page-hero articles-hero">
+      <div class="container page-hero-inner articles-hero-inner">
+        <span class="eyebrow">Cedar Vyne / Articles</span>
+        <h1 class="page-hero-title">Small reads.<br><em>Useful shifts.</em></h1>
+        <p class="page-hero-desc">Short, focused ideas for making your brand, website and growth engine work better.</p>
+      </div>
+    </section>
+
+    <!-- ============================= Articles ============================ -->
+    <section class="section articles-content" id="articles-list">
+      <div class="container">
+        <div class="articles-intro" data-reveal>
+          <div>
+            <span class="section-label">The short list</span>
+            <h2>One good idea at a time.</h2>
+          </div>
+          <p>Quick perspectives for busy teams. No filler, no long reports — just a clear thought you can put to work today.</p>
+        </div>
+
+        <div class="article-filters" aria-label="Article categories" data-reveal>
+          <button class="article-filter is-active" type="button" data-filter="all">All articles</button>
+          <button class="article-filter" type="button" data-filter="strategy">Strategy</button>
+          <button class="article-filter" type="button" data-filter="design">Design</button>
+          <button class="article-filter" type="button" data-filter="growth">Growth</button>
+        </div>
+
+        <div class="short-article-grid" id="articleGrid">
+          <article class="short-article" id="article-clarity" data-category="strategy" data-reveal>
+            <div class="short-article-index">01</div>
+            <div>
+              <span class="short-article-meta">Strategy <i>·</i> 3 min</span>
+              <h3>Clarity is a competitive advantage.</h3>
+              <p>When your message is easy to repeat, your audience knows exactly why to choose you.</p>
+              <a href="#article-clarity" class="short-article-link">Read article <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="short-article" id="article-design" data-category="design" data-reveal style="--reveal-delay: 80ms">
+            <div class="short-article-index">02</div>
+            <div>
+              <span class="short-article-meta">Design <i>·</i> 4 min</span>
+              <h3>Design the next step, not the whole journey.</h3>
+              <p>Focused interfaces help people move with confidence instead of stopping to decode.</p>
+              <a href="#article-design" class="short-article-link">Read article <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="short-article" id="article-systems" data-category="growth" data-reveal>
+            <div class="short-article-index">03</div>
+            <div>
+              <span class="short-article-meta">Growth <i>·</i> 3 min</span>
+              <h3>Small systems beat big intentions.</h3>
+              <p>A repeatable weekly rhythm turns good marketing into dependable momentum.</p>
+              <a href="#article-systems" class="short-article-link">Read article <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="short-article" id="article-pages" data-category="strategy" data-reveal style="--reveal-delay: 80ms">
+            <div class="short-article-index">04</div>
+            <div>
+              <span class="short-article-meta">Strategy <i>·</i> 5 min</span>
+              <h3>Every page needs one clear job.</h3>
+              <p>Give each page a purpose and your website becomes easier to navigate and improve.</p>
+              <a href="#article-pages" class="short-article-link">Read article <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="short-article" id="article-trust" data-category="design" data-reveal>
+            <div class="short-article-index">05</div>
+            <div>
+              <span class="short-article-meta">Design <i>·</i> 4 min</span>
+              <h3>Trust is built in the details.</h3>
+              <p>Spacing, language and consistency quietly shape how credible a brand feels.</p>
+              <a href="#article-trust" class="short-article-link">Read article <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="short-article" id="article-metrics" data-category="growth" data-reveal style="--reveal-delay: 80ms">
+            <div class="short-article-index">06</div>
+            <div>
+              <span class="short-article-meta">Growth <i>·</i> 6 min</span>
+              <h3>Measure what changes the decision.</h3>
+              <p>Useful metrics connect activity to the business choices that matter next.</p>
+              <a href="#article-metrics" class="short-article-link">Read article <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== Note =============================== -->
+    <section class="articles-note">
+      <div class="container articles-note-inner" data-reveal>
+        <div>
+          <span class="section-label">Need the longer version?</span>
+          <h2>Go deeper in the <a href="blog.html">Cedar Vyne Journal <span aria-hidden="true">↗</span></a></h2>
+        </div>
+        <a href="blog.html" class="btn btn-outline">Visit the blog</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== Footer ============================= -->
+  <footer class="site-footer">
+    <div class="container footer-shell">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo" aria-label="Cedar Vyne home">
+            <svg class="logo-mark" viewBox="0 0 72 68" aria-hidden="true">
+              <text class="cv-c" x="-1" y="52" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="62" font-weight="500">C</text>
+              <text class="cv-v" x="25" y="58" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="56" font-weight="500">V</text>
+            </svg>
+            <span class="logo-word">Cedar <em>Vyne</em></span>
+          </a>
+          <p class="footer-intro">We build websites, growth strategies and digital experiences for ambitious businesses worldwide.</p>
+        </div>
+
+        <div class="footer-links-wrap">
+          <div class="footer-links">
+            <h3>Services</h3>
+            <ul>
+              <li><a href="index.html#services">SEO</a></li>
+              <li><a href="index.html#services">Web design &amp; development</a></li>
+              <li><a href="index.html#services">Social media management</a></li>
+              <li><a href="index.html#services">Creative design</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="index.html#about">About</a></li>
+              <li><a href="index.html#about">Story</a></li>
+              <li><a href="index.html#about">Mission</a></li>
+              <li><a href="index.html#process">Process</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links">
+            <h3>Resources</h3>
+            <ul>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="articles.html">Articles</a></li>
+              <li><a href="guides.html">Guides</a></li>
+              <li><a href="resources.html">Resources</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links">
+            <h3>Connection</h3>
+            <ul class="social-list">
+              <li><a href="https://www.linkedin.com/company/cedar-vyne/" target="_blank" rel="noreferrer noopener">LinkedIn</a></li>
+              <li><a href="https://www.instagram.com/cedarvyne" target="_blank" rel="noreferrer noopener">Instagram</a></li>
+              <li><a href="https://www.facebook.com/share/14paiCWcft9/" target="_blank" rel="noreferrer noopener">Facebook</a></li>
+              <li><a href="https://x.com/CedarVyne" target="_blank" rel="noreferrer noopener">X</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 Cedar Vyne. All rights reserved.</p>
+        <p class="built-with">Built with purpose.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="forms-config.js"></script>
+  <script src="script.js"></script>
+  <script>
+    /* Filter the short articles by category. */
+    (function () {
+      var buttons = document.querySelectorAll(".article-filter");
+      var articles = document.querySelectorAll(".short-article");
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          buttons.forEach(function (other) {
+            other.classList.remove("is-active");
+          });
+          button.classList.add("is-active");
+          var category = button.dataset.filter;
+          articles.forEach(function (article) {
+            article.hidden =
+              category !== "all" && article.dataset.category !== category;
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
